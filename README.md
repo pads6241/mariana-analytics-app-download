@@ -1,4 +1,4 @@
-﻿# Click the link below to download Mariana on iOS!
+﻿# Click below to download Mariana on iOS and Android!
  https://mariana-analytics.app/
 
  <div>
