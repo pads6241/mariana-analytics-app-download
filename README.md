@@ -12,4 +12,4 @@
 <img width="402" alt="Price history" src="screenshots/3-price-history.jpg" />
 <img width="402" alt="Deal" src="screenshots/4-deal.jpg" />
 <img width="402" alt="History" src="screenshots/5-history.jpg" />
-<img width="402" alt="Tools" src="screenshots/6-tools.jpg" />
+<img width="402" alt="Tools" src="screenshots/6-tools.png" />
